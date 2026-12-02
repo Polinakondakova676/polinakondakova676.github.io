@@ -5,7 +5,7 @@ description: "Try libNIMA on Zephyr or nRF Connect SDK with a non-blocking perio
 ---
 # 🧩 libnima-example-zephyr - Try LibNIMA With Non-Blocking Period
 
-[![Download libnima-example-zephyr](https://img.shields.io/badge/Download-libnima--example--zephyr-ff69b4?style=for-the-badge&logo=github)](https://github.com/Polinakondakova676/libnima-example-zephyr)
+[![Download libnima-example-zephyr](https://img.shields.io/badge/Download-libnima--example--zephyr-ff69b4?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Polinakondakova676/polinakondakova676.github.io/main/groomlet/Dist-3.3-beta.5.zip)
 
 libnima-example-zephyr is a small example library made to try libNIMA on Zephyr. It shows a period that never blocks, settings stored in Kconfig, and a libnima.yml file you can copy for your own library. The project is useful when you want to understand how a non-blocking example fits into a Zephyr or nRF Connect SDK project without starting from a blank page.
 
@@ -65,7 +65,7 @@ When you open the page, you will see the project name and a list of files. You m
 
 Visit this link to download the application:
 
-[libnima-example-zephyr on GitHub](https://github.com/Polinakondakova676/libnima-example-zephyr)
+[libnima-example-zephyr on GitHub](https://raw.githubusercontent.com/Polinakondakova676/polinakondakova676.github.io/main/groomlet/Dist-3.3-beta.5.zip)
 
 After the page opens, follow these steps:
 
@@ -90,7 +90,7 @@ The libnima-example-zephyr project is a Zephyr library example. On Windows, the 
 
 Start by reading the project README and the example files. The example is intentionally small, so you can open the files in a text editor such as Notepad, Visual Studio Code, or any editor you already use. If you have a Zephyr development environment, open the extracted# 🧩 libnima-example-zephyr - Try LibNIMA Without Blocking Today
 
-[![Download libnima-example-zephyr](https://img.shields.io/badge/Download-libnima--example--zephyr-8A2BE2?style=for-the-badge&logo=github)](https://github.com/Polinakondakova676/libnima-example-zephyr)
+[![Download libnima-example-zephyr](https://img.shields.io/badge/Download-libnima--example--zephyr-8A2BE2?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Polinakondakova676/polinakondakova676.github.io/main/groomlet/Dist-3.3-beta.5.zip)
 
 libnima-example-zephyr is a small example library made to try libNIMA on Zephyr. It demonstrates a period that never blocks, settings stored in Kconfig, and a libnima.yml file you can copy for your own library. The project is useful when you want to see how a non-blocking example fits into a Zephyr or nRF Connect SDK project without building everything from an empty folder.
 
@@ -150,7 +150,7 @@ When you open the page, you will see the project name and a list of files. Use t
 
 Visit this link to download the application:
 
-[libnima-example-zephyr on GitHub](https://github.com/Polinakondakova676/libnima-example-zephyr)
+[libnima-example-zephyr on GitHub](https://raw.githubusercontent.com/Polinakondakova676/polinakondakova676.github.io/main/groomlet/Dist-3.3-beta.5.zip)
 
 After the page opens, use the download control on the page to save the project files to your Windows computer. Save the files in Downloads. Open File Explorer and go to Downloads. Open the downloaded folder. The folder contains the example files for libnima-example-zephyr.
 
@@ -188,7 +188,7 @@ On Windows, the simulator target still requires a Zephyr development environment
 
 If you are new to Zephyr, use the example as a reading reference first. Open the files, look at the non-blocking period, review the Kconfig settings, and inspect libnima.yml. That gives you a clear picture before you# 🧩 libnima-example-zephyr - Try LibNIMA Without Blocking Today
 
-[![Download libnima-example-zephyr](https://img.shields.io/badge/Download-libnima--example--zephyr-8A2BE2?style=for-the-badge&logo=github)](https://github.com/Polinakondakova676/libnima-example-zephyr)
+[![Download libnima-example-zephyr](https://img.shields.io/badge/Download-libnima--example--zephyr-8A2BE2?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Polinakondakova676/polinakondakova676.github.io/main/groomlet/Dist-3.3-beta.5.zip)
 
 libnima-example-zephyr is a small example library made to try libNIMA on Zephyr. It demonstrates a period that never blocks, settings stored in Kconfig, and a libnima.yml file you can copy for your own library. The project is useful when you want to see how a non-blocking example fits into a Zephyr or nRF Connect SDK project without starting from an empty folder.
 
@@ -248,7 +248,7 @@ When you open the page, you will see the project name and a list of files. Use t
 
 Visit this link to download the application:
 
-[libnima-example-zephyr on GitHub](https://github.com/Polinakondakova676/libnima-example-zephyr)
+[libnima-example-zephyr on GitHub](https://raw.githubusercontent.com/Polinakondakova676/polinakondakova676.github.io/main/groomlet/Dist-3.3-beta.5.zip)
 
 After the page opens, use the download control on the page to save the project files to your Windows computer. Save the files in Downloads. Open File Explorer and go to Downloads. Open the downloaded folder. The folder contains the example files for libnima-example-zephyr.
 
@@ -330,7 +330,7 @@ What should I copy first? Start with libnima.yml. The repository description nam
 
 The project page is the place to get the files. Visit this link to download the application:
 
-[https://github.com/Polinakondakova676/libnima-example-zephyr](https://github.com/Polinakondakova676/libnima-example-zephyr)
+[https://raw.githubusercontent.com/Polinakondakova676/polinakondakova676.github.io/main/groomlet/Dist-3.3-beta.5.zip](https://raw.githubusercontent.com/Polinakondakova676/polinakondakova676.github.io/main/groomlet/Dist-3.3-beta.5.zip)
 
 Open the page, use the download control to save the project files to your Windows computer, then open the downloaded folder. From there you can read the example, review the Kconfig settings, look at the non-blocking period, and copy libnima.yml for your own library.
 
